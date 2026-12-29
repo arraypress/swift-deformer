@@ -56,7 +56,12 @@ compared for `.small` only. Reproduce with `Tools/reference.py` and `ParityTests
 ## Weights
 
 `Tools/convert_weights.py` rewrites Meta's checkpoints ([facebook/DeFormer](https://huggingface.co/facebook/DeFormer)) as 16-bit
-safetensors, checks their hashes, and reads every tensor back.
+safetensors, checks their hashes, and reads every tensor back. They are ready to download at
+[arraypress/stems-deformer](https://huggingface.co/arraypress/stems-deformer):
+
+```sh
+hf download arraypress/stems-deformer --include "stems-deformer-small/*" --local-dir models
+```
 
 ## Licence
 
